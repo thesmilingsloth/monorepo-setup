@@ -2,16 +2,18 @@
   "name": "bloombudget-fe",
   "private": true,
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
-    "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types"
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "analyze": "turbo analyze",
+    "check": "pnpm dlx ultracite@latest check",
+    "fix": "pnpm dlx ultracite@latest fix",
+    "clean": "git clean -xdf node_modules"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
+    "@biomejs/biome": "2.2.5",
     "turbo": "^2.5.8",
-    "typescript": "5.9.2"
+    "typescript": "5.9.2",
+    "ultracite": "5.6.2"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
