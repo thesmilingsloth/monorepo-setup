@@ -5,15 +5,26 @@
     "build": "turbo build",
     "dev": "turbo dev",
     "analyze": "turbo analyze",
+    "typecheck": "turbo typecheck",
+    "prepare": "turbo prepare",
+    "prepare-apps": "pnpm install && turbo prepare --filter=apps/**",
+    "prepare-packages": "pnpm install && turbo prepare --filter=packages/**",
     "check": "pnpm dlx ultracite@latest check",
     "fix": "pnpm dlx ultracite@latest fix",
-    "clean": "git clean -xdf node_modules"
+    "clean": "git clean -xdf node_modules",
+    "delete-build-apps": "rimraf apps/*/.next apps/*/dist",
+    "delete-build-packages": "rimraf packages/*/.next packages/*/dist",
+    "delete-build": "pnpm run delete-build-apps && pnpm run delete-build-packages && rimraf .next dist",
+    "delete-deps-apps": "rimraf apps/*/node_modules",
+    "delete-deps-packages": "rimraf packages/*/node_modules",
+    "delete-deps": "pnpm run delete-deps-apps && pnpm run delete-deps-packages && rimraf node_modules"
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.5",
     "turbo": "^2.5.8",
     "typescript": "5.9.2",
-    "ultracite": "5.6.2"
+    "ultracite": "5.6.2",
+    "rimraf": "^6.0.1"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {

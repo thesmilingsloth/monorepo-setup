@@ -1,0 +1,45 @@
+{
+  "name": "@bloombudget/definitions",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Types, Interface, Enums, Constants used in Web and Mobile Apps",
+  "license": "MIT",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./types/*": {
+      "import": "./dist/types/*.mjs",
+      "require": "./dist/types/*.js",
+      "types": "./dist/types/*.d.ts"
+    },
+    "./constants/*": {
+      "import": "./dist/constants/*.mjs",
+      "require": "./dist/constants/*.js",
+      "types": "./dist/constants/*.d.ts"
+    }
+  },
+  "files": [
+    "dist/**"
+  ],
+  "scripts": {
+    "prepare": "tsup",
+    "clean": "git clean -xdf .cache .turbo dist node_modules"
+  },
+  "devDependencies": {
+    "@bloombudget/tsconfig": "workspace:*",
+    "@types/react": "^19",
+    "tsup": "^8.0.2",
+    "typescript": "^5"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "zod": "^4.1.12"
+  }
+}
