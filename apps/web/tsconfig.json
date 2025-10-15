@@ -16,6 +16,6 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts"
-  ],
+, "../../packages/observability/src/adapters/console-analytics.ts", "../../packages/observability/src/adapters/console-logger.ts"  ],
   "exclude": ["node_modules"]
 }
