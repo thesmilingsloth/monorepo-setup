@@ -1,8 +1,8 @@
 import type { AnalyticsEvent } from "@bloombudget/definitions/types/analytics";
 
-import { BaseAnalytics } from "@/core/analytics";
+import { Analytics } from "@bloombudget/observability/core/analytics";
 
-export class ConsoleAnalytics extends BaseAnalytics {
+export class ConsoleAnalytics extends Analytics {
   track(event: AnalyticsEvent) {
     // biome-ignore lint/suspicious/noConsole: we need to use console for debugging
     console.info(

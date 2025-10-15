@@ -1,11 +1,11 @@
-import type { HttpClient } from "@bloombudget/definitions/types/http";
+import type { HttpClient as HttpClientInterface } from "@bloombudget/definitions/types/http";
 import { createContext, useContext } from "react";
 
 type HttpClientProviderProps = React.PropsWithChildren<{
-  httpClient: HttpClient;
+  httpClient: HttpClientInterface;
 }>;
 
-const HttpClientContext = createContext<HttpClient | null>(null);
+const HttpClientContext = createContext<HttpClientInterface | null>(null);
 
 export function HttpClientProvider({
   children,
@@ -18,7 +18,7 @@ export function HttpClientProvider({
   );
 }
 
-export function useHttpClient(): HttpClient {
+export function useHttpClient(): HttpClientInterface {
   const context = useContext(HttpClientContext);
 
   if (!context) {

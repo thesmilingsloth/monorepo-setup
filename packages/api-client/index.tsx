@@ -1,11 +1,11 @@
-import type { HttpClient } from "@bloombudget/definitions/types/http";
+import type { HttpClient as HttpClientInterface } from "@bloombudget/definitions/types/http";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { HttpClientProvider } from "./providers/http-client";
 import { ServicesProvider } from "./providers/services";
 
 type ApiClientProviderProps = React.PropsWithChildren<{
-  httpClient: HttpClient;
+  httpClient: HttpClientInterface;
 }>;
 
 const queryClient = new QueryClient();

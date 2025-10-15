@@ -233,13 +233,10 @@ importers:
 
   packages/observability:
     dependencies:
-      react:
-        specifier: '>=19'
-        version: 19.1.0
-    devDependencies:
       '@bloombudget/definitions':
         specifier: workspace:*
         version: link:../definitions
+    devDependencies:
       '@bloombudget/tsconfig':
         specifier: workspace:*
         version: link:../tsconfig
@@ -249,9 +246,9 @@ importers:
       '@types/react':
         specifier: ^19
         version: 19.1.0
-      tsup:
-        specifier: ^8.0.2
-        version: 8.5.0(jiti@2.6.1)(postcss@8.5.6)(typescript@5.9.2)
+      react:
+        specifier: ^19.1.0
+        version: 19.1.0
       typescript:
         specifier: ^5
         version: 5.9.2

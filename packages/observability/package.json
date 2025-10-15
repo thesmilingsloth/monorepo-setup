@@ -1,33 +1,19 @@
 {
   "name": "@bloombudget/observability",
-  "version": "0.1.0",
+  "version": "0.0.0",
   "private": true,
-  "main": "./dist/index.js",
-  "exports": {
-    ".": "./dist/index.js",
-    "./adapters": {
-      "types": "./dist/adapters/index.d.ts",
-      "import": "./dist/adapters/index.mjs",
-      "require": "./dist/adapters/index.js"
-    },
-    "./react": {
-      "types": "./dist/react/index.d.ts",
-      "import": "./dist/react/index.mjs",
-      "require": "./dist/react/index.js"
-    }
-  },
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
     "clean": "git clean -xdf .cache .turbo dist node_modules",
     "typecheck": "tsc --noEmit"
   },
+  "dependencies": {
+    "@bloombudget/definitions": "workspace:*"
+  },
   "devDependencies": {
-    "@bloombudget/definitions": "workspace:*",
     "@bloombudget/tsconfig": "workspace:*",
     "@types/node": "^20",
     "@types/react": "^19",
-    "tsup": "^8.0.2",
+    "react": "^19.1.0",
     "typescript": "^5"
   },
   "peerDependencies": {

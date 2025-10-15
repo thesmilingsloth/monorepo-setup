@@ -1,10 +1,10 @@
 import type {
-  Analytics,
   AnalyticsEvent,
+  Analytics as AnalyticsInterface,
   ObservabilityConfig,
 } from "@bloombudget/definitions/types/analytics";
 
-export abstract class BaseAnalytics implements Analytics {
+export abstract class Analytics implements AnalyticsInterface {
   protected readonly config: ObservabilityConfig;
 
   constructor(config: ObservabilityConfig) {

@@ -1,18 +1,18 @@
 import { DEFAULT_API_TIMEOUT } from "@bloombudget/definitions/constants/services";
-import type { Analytics } from "@bloombudget/definitions/types/analytics";
-import type { HttpClient } from "@bloombudget/definitions/types/http";
-import type { Logger } from "@bloombudget/definitions/types/logger";
+import type { AnalyticsInterface } from "@bloombudget/definitions/types/analytics";
+import type { HttpClientInterface } from "@bloombudget/definitions/types/http";
+import type { LoggerInterface } from "@bloombudget/definitions/types/logger";
 import { AxiosHttpClient } from "@/core/adapters/axios-http-client";
 
-let httpClient: HttpClient;
+let httpClient: HttpClientInterface;
 
 export function createDefaultHttpClient(
   baseURL: string,
   options?: {
-    logger?: Logger;
-    analytics?: Analytics;
+    logger?: LoggerInterface;
+    analytics?: AnalyticsInterface;
   }
-): HttpClient {
+): HttpClientInterface {
   if (!httpClient) {
     httpClient = new AxiosHttpClient(
       baseURL,

@@ -1,7 +1,10 @@
 import type { ObservabilityConfig } from "@bloombudget/definitions/types/analytics";
-import type { Logger, LogLevel } from "@bloombudget/definitions/types/logger";
+import type {
+  Logger as LoggerInterface,
+  LogLevel,
+} from "@bloombudget/definitions/types/logger";
 
-export abstract class BaseLogger implements Logger {
+export abstract class Logger implements LoggerInterface {
   protected readonly config: ObservabilityConfig;
 
   constructor(config: ObservabilityConfig) {

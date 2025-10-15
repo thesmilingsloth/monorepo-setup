@@ -1,38 +1,34 @@
+import type { HttpClientOptions } from "@bloombudget/api-client/core/http-client";
+import { HttpClient } from "@bloombudget/api-client/core/http-client";
 import { HttpError } from "@bloombudget/api-client/core/http-error";
 import { DEFAULT_API_TIMEOUT } from "@bloombudget/definitions/constants/services";
 import type {
-  HttpClient,
   HttpRequestConfig,
   HttpResponse,
 } from "@bloombudget/definitions/types/http";
-import type { Logger } from "@bloombudget/definitions/types/logger";
-import axios, {
-  type AxiosError,
-  type AxiosInstance,
-  type AxiosRequestConfig,
-  type AxiosResponse,
+import type {
+  AxiosError,
+  AxiosInstance,
+  AxiosRequestConfig,
+  AxiosResponse,
 } from "axios";
+import axios from "axios";
 
-export class AxiosHttpClient implements HttpClient {
+export class AxiosHttpClient extends HttpClient {
   private readonly instance: AxiosInstance;
-  private authToken: string | null = null;
-  private readonly logger?: Logger;
 
   constructor(
     baseURL: string,
     defaultConfig: HttpRequestConfig = {},
-    options?: {
-      logger?: Logger;
-    }
+    options?: HttpClientOptions
   ) {
+    super(options);
     this.instance = axios.create({
       baseURL,
       headers: defaultConfig.headers,
       timeout: defaultConfig.timeout ?? DEFAULT_API_TIMEOUT,
       params: defaultConfig.params,
     });
-
-    this.logger = options?.logger;
 
     this.initializeInterceptors();
   }
@@ -162,13 +158,5 @@ export class AxiosHttpClient implements HttpClient {
     );
 
     return this.adaptResponse(response);
-  }
-
-  getAuthToken(): string | null {
-    return this.authToken;
-  }
-
-  setAuthToken(token: string | null): void {
-    this.authToken = token;
   }
 }
