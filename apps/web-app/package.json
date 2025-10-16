@@ -1,5 +1,5 @@
 {
-  "name": "web",
+  "name": "@bloombudget/web-app",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -13,9 +13,12 @@
   "dependencies": {
     "@bloombudget/api-client": "workspace:*",
     "@bloombudget/definitions": "workspace:*",
+    "@bloombudget/design-system": "workspace:*",
     "@bloombudget/feature-flags": "workspace:*",
+    "@bloombudget/internationalization": "workspace:*",
     "@bloombudget/next-config": "workspace:*",
     "@bloombudget/observability": "workspace:*",
+    "@rescale/nemo": "^2.0.2",
     "@t3-oss/env-nextjs": "^0.13.8",
     "axios": "^1.12.2",
     "next": "15.5.4",

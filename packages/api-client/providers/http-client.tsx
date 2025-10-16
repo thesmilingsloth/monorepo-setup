@@ -1,3 +1,5 @@
+"use client";
+
 import type { HttpClient as HttpClientInterface } from "@bloombudget/definitions/types/http";
 import { createContext, useContext } from "react";
 

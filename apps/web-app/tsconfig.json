@@ -10,12 +10,6 @@
       "@bloombudget/*": ["../../packages/*"]
     }
   },
-  "include": [
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    "core/adapters/console-analytics.ts",
-    "core/adapters/console-logger.ts"
-  ],
+  "include": ["**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
 }

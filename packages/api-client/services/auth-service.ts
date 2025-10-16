@@ -1,9 +1,9 @@
+import { BaseService } from "@bloombudget/api-client/core/base-service";
 import type {
   LoginRequest,
   LoginResponse,
   ProfileResponse,
 } from "@bloombudget/definitions/types/auth";
-import { BaseService } from "@/core/base-service";
 
 /**
  * User Auth service

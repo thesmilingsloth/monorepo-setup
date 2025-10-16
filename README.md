@@ -27,7 +27,7 @@ pnpm install
 pnpm dev
 ```
 
-This will run Turbo in dev mode and start the app(s) as needed. App default port: `apps/web` on 3000.
+This will run Turbo in dev mode and start the app(s) as needed. App default port: `apps/web-app` on 3000.
 
 ### Workspace Scripts (root)
 
@@ -44,7 +44,7 @@ This will run Turbo in dev mode and start the app(s) as needed. App default port
 
 ### Project Structure
 
-- `apps/web` – Next.js application
+- `apps/web-app` – Next.js application
 - `packages/api-client` – service layer and React Query providers
 - `packages/definitions` – shared contracts (types/constants)
 - `packages/design-system` – theming and UI utilities
@@ -57,7 +57,7 @@ This will run Turbo in dev mode and start the app(s) as needed. App default port
 
 1. Update contracts in `packages/definitions`
 2. Implement services/hooks in `packages/api-client`
-3. Consume from `apps/web`
+3. Consume from `apps/web-app`
 
 ### Troubleshooting
 

@@ -1,6 +1,8 @@
+"use client";
+
+import { useHttpClient } from "@bloombudget/api-client/providers/http-client";
+import { AuthService } from "@bloombudget/api-client/services/auth-service";
 import { createContext, useContext, useMemo } from "react";
-import { useHttpClient } from "@/providers/http-client";
-import { AuthService } from "@/services/auth-service";
 
 type Services = {
   auth: AuthService;

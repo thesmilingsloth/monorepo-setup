@@ -1,3 +1,5 @@
+import type { Environment } from "./env";
+
 export interface AnalyticsEvent {
   name: string;
   properties?: Record<string, unknown>;
@@ -14,5 +16,5 @@ export interface Analytics {
 export interface ObservabilityConfig {
   serviceName: string;
   version: string;
-  env: "development" | "production";
+  env: Environment;
 }

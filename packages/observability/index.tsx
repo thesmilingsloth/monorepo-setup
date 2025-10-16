@@ -1,3 +1,5 @@
+"use client";
+
 import type { Analytics } from "@bloombudget/definitions/types/analytics";
 import type { Logger } from "@bloombudget/definitions/types/logger";
 import type { PropsWithChildren } from "react";
