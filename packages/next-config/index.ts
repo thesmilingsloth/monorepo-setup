@@ -8,6 +8,15 @@ export const config: NextConfig = {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [],
   },
+  transpilePackages: [
+    "@bloombudget/api-client",
+    "@bloombudget/design-system",
+    "@bloombudget/definitions",
+    "@bloombudget/feature-flags",
+    "@bloombudget/internationalization",
+    "@bloombudget/next-config",
+    "@bloombudget/observability",
+  ],
 
   // biome-ignore lint/suspicious/useAwait: rewrites is async
   async rewrites() {

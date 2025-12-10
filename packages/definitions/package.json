@@ -30,6 +30,7 @@
   ],
   "scripts": {
     "prepare": "tsup",
+    "dev": "tsup --watch",
     "clean": "git clean -xdf .cache .turbo dist node_modules"
   },
   "devDependencies": {
